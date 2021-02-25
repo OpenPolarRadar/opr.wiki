@@ -10,3 +10,12 @@ https://www.openpolarradar.org/
 
 You tube channel:
 https://www.youtube.com/channel/UCTF0qRFDpBVdDygvIuRQwag
+
+Slack:
+https://openpolarradar.slack.com/
+
+Twitter:
+#openpolarradar
+
+Discord server:
+openpolarradar
